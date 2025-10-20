@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "jsx": "react",
+    "module": "esnext",
+    "target": "ES2022",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./out_test",
+    "rootDir": "./",
+    "allowImportingTsExtensions": false,
+    "noEmit": false,
+    "paths": {
+      "@backend/*": ["./src/backend/*"],
+      "@/*": ["./*"]               
+    },
+    
+  },
+  "tsc-alias": {
+      "resolveFullPaths": true,
+    },
+  "include": ["test/**/*", "src/**/*"],
+  "exclude": ["node_modules", "out"]
+}

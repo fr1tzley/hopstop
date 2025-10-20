@@ -1,0 +1,16 @@
+<svg width="1280" height="832" viewBox="0 0 1280 832" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_31_5)">
+<rect width="1280" height="832" fill="#EAEAEA"/>
+<ellipse opacity="0.4" cx="304" cy="368" rx="89" ry="87" fill="#57D5B8"/>
+<ellipse opacity="0.4" cx="614" cy="692.5" rx="283" ry="276.5" fill="#57D5B8"/>
+<ellipse opacity="0.4" cx="794" cy="346" rx="234" ry="229" fill="#A2EA76"/>
+<ellipse opacity="0.4" cx="1046.5" cy="477.5" rx="150.5" ry="147.5" fill="#A2EA76"/>
+<foreignObject x="-300" y="-300" width="1880" height="1432"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(150px);clip-path:url(#bgblur_1_31_5_clip_path);height:100%;width:100%"></div></foreignObject><rect data-figma-bg-blur-radius="300" width="1280" height="832" fill="white" fill-opacity="0.18"/>
+</g>
+<defs>
+<clipPath id="bgblur_1_31_5_clip_path" transform="translate(300 300)"><rect width="1280" height="832"/>
+</clipPath><clipPath id="clip0_31_5">
+<rect width="1280" height="832" fill="white"/>
+</clipPath>
+</defs>
+</svg>
